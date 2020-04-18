@@ -20,7 +20,7 @@ G28             ; Home XYZ.
 ```
 G29 P1          ; Do automated probing of the bed.
 G29 T           ; Have a first look at the bed level values.
-G29 P3			; Do an autofill if points whee missing in previous step
+G29 P3          ; Do an autofill if points whee missing in previous step
 G29 S1          ; Save UBL mesh points to EEPROM Mesh position 1.
 G29 F 10.0      ; Set Fade Height for correction at 10.0 mm.
 G29 A           ; Activate the UBL System.
@@ -30,13 +30,13 @@ M500            ; Save current setup. WARNING: UBL will be active at power up, b
 ### Calibrate Z-probe offset
 ```
 G1 x150 y150    ; Go to center position
-M211 S0			; Disable soft endstops
+M211 S0		; Disable soft endstops
 M851 z0.0   	; zero Z-probe offset
 G28             ; Home XYZ. May not be necessary, just in case
                 ; Move nozzle down until just touching the paper (using pronterface vertical movement)
-M114			; Check Z-value. Value will be likely negative (e.g. -1.7)
-M851 z<value>  	; set Z-probe offset. 
-M503			; Look at EEPROM settings, check that Z-value is set correctly
+M114            ; Check Z-value. Value will be likely negative (e.g. -1.7)
+M851 z<value>   ; set Z-probe offset. 
+M503            ; Look at EEPROM settings, check that Z-value is set correctly
 M500            ; (Re)save state information.
 ```
 
