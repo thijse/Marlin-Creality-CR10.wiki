@@ -24,7 +24,7 @@ G29 P3          ; Do an autofill if points whee missing in previous step
 G29 S1          ; Save UBL mesh points to EEPROM Mesh position 1.
 G29 F 10.0      ; Set Fade Height for correction at 10.0 mm.
 G29 A           ; Activate the UBL System.
-M500            ; Save current setup. WARNING: UBL will be active at power up, before any `G28`.
+M500            ; Save current setup. 
 ```
 
 ### Calibrate Z-probe offset
