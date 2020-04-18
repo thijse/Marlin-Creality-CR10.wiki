@@ -1,10 +1,10 @@
 This page gives an overview of how to Calibrate your bed mesh & Z-probe offset
 
-## Install Pronterface
+### Install Pronterface
 https://github.com/kliment/Printrun/releases/tag/printrun-1.6.0
 
 
-###Clear Bed leveling
+### Clear Bed leveling
 ```
 M502            ; Reset settings to configuration defaults...
 M500            ; ...and Save to EEPROM. Use this on a new install.
@@ -16,7 +16,7 @@ M190 S65        ; Heat bed. Not required, but having the printer at temperature 
 M104 S210       ; Heat nozzle. Not required, but having the printer at temperature helps accuracy
 G28             ; Home XYZ.
 
-###Bed leveling
+### Bed leveling
 ```
 G29 P1          ; Do automated probing of the bed.
 G29 T           ; Have a first look at the bed level values.
@@ -40,8 +40,7 @@ M503			; Look at EEPROM settings, check that Z-value is set correctly
 M500            ; (Re)save state information.
 ```
 
-
-###Check mesh
+### Check mesh
 ```
 G28             ; Home XYZ.
 G26 C P10.0     ; Produce mesh validation pattern after 10 mm priming for 1.75mm filament  using PLA temperatures
