@@ -7,8 +7,10 @@ https://github.com/kliment/Printrun/releases/tag/printrun-1.6.0
 ### Clear Bed leveling
 ```
 M502            ; Reset settings to configuration defaults...
+M851 z0.0   	; zero Z-probe offset
 M500            ; ...and Save to EEPROM. Use this on a new install.
 M501            ; Read back in the saved EEPROM.  
+
 ```
 
 ### Prepare for bed leveling 
@@ -16,6 +18,7 @@ M501            ; Read back in the saved EEPROM.
 M190 S65        ; Heat bed. Not required, but having the printer at temperature helps accuracy
 M104 S210       ; Heat nozzle. Not required, but having the printer at temperature helps accuracy
 G28             ; Home XYZ.
+```
 
 ### Bed leveling
 ```
