@@ -12,6 +12,7 @@ M501            ; Read back in the saved EEPROM.
 ```
 
 ### Prepare for bed leveling 
+```
 M190 S65        ; Heat bed. Not required, but having the printer at temperature helps accuracy
 M104 S210       ; Heat nozzle. Not required, but having the printer at temperature helps accuracy
 G28             ; Home XYZ.
